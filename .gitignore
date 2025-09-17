@@ -1,0 +1,34 @@
+# Dependencies
+/vendor/
+/composer.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Cache
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+
+# Debug
+/storage/debugbar/*
+
+# IDE
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

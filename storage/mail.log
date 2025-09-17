@@ -1,0 +1,64 @@
+==== EMAIL (simulated) ====
+To: staff@localhost
+Subject: New Booking #1
+From: no-reply@localhost
+Date: 2025-09-17T14:16:16+00:00
+Body:
+<h2>New Booking Received</h2><p><strong>Name:</strong> Test User</p><p><strong>Email:</strong> test@example.com</p><p><strong>Phone:</strong> +1234567890</p><p><strong>Room Type:</strong> standard</p><p><strong>Guests:</strong> 2</p><p><strong>Check-in:</strong> 2025-10-01</p><p><strong>Check-out:</strong> 2025-10-03</p><h3>Transport</h3><p><strong>Required:</strong> No</p>
+----------------------------------------
+==== EMAIL (simulated) ====
+To: test@example.com
+Subject: Your Booking Has Been Received
+From: no-reply@localhost
+Date: 2025-09-17T14:16:18+00:00
+Body:
+<p>Dear Test User,</p><p>Thank you for your booking at Rabaul Hotel. We have received your request and will confirm it shortly.</p><p><strong>Summary</strong></p><ul><li>Room Type: standard</li><li>Guests: 2</li><li>Check-in: 2025-10-01</li><li>Check-out: 2025-10-03</li><li>Transport Required: No</li></ul><p>Sincerely,<br/>Rabaul Hotel</p>
+----------------------------------------
+==== EMAIL (simulated) ====
+To: staff@localhost
+Subject: New Booking #2
+From: no-reply@localhost
+Date: 2025-09-17T14:22:12+00:00
+Body:
+<h2>New Booking Received</h2><p><strong>Name:</strong> Test User</p><p><strong>Email:</strong> test@example.com</p><p><strong>Phone:</strong> +1234567890</p><p><strong>Room Type:</strong> standard</p><p><strong>Guests:</strong> 2</p><p><strong>Check-in:</strong> 2025-10-01</p><p><strong>Check-out:</strong> 2025-10-03</p><h3>Transport</h3><p><strong>Required:</strong> No</p>
+----------------------------------------
+==== EMAIL (simulated) ====
+To: test@example.com
+Subject: Your Booking Has Been Received
+From: no-reply@localhost
+Date: 2025-09-17T14:22:14+00:00
+Body:
+<p>Dear Test User,</p><p>Thank you for your booking at Rabaul Hotel. We have received your request and will confirm it shortly.</p><p><strong>Summary</strong></p><ul><li>Room Type: standard</li><li>Guests: 2</li><li>Check-in: 2025-10-01</li><li>Check-out: 2025-10-03</li><li>Transport Required: No</li></ul><p>Sincerely,<br/>Rabaul Hotel</p>
+----------------------------------------
+==== EMAIL (simulated) ====
+To: staff@localhost
+Subject: New Booking #3
+From: no-reply@localhost
+Date: 2025-09-17T14:26:13+00:00
+Body:
+<h2>New Booking Received</h2><p><strong>Name:</strong> Test User</p><p><strong>Email:</strong> test@example.com</p><p><strong>Phone:</strong> +1234567890</p><p><strong>Room Type:</strong> standard</p><p><strong>Guests:</strong> 2</p><p><strong>Check-in:</strong> 2025-10-01</p><p><strong>Check-out:</strong> 2025-10-03</p><h3>Transport</h3><p><strong>Required:</strong> No</p>
+----------------------------------------
+==== EMAIL (simulated) ====
+To: test@example.com
+Subject: Your Booking Has Been Received
+From: no-reply@localhost
+Date: 2025-09-17T14:26:15+00:00
+Body:
+<p>Dear Test User,</p><p>Thank you for your booking at Rabaul Hotel. We have received your request and will confirm it shortly.</p><p><strong>Summary</strong></p><ul><li>Room Type: standard</li><li>Guests: 2</li><li>Check-in: 2025-10-01</li><li>Check-out: 2025-10-03</li><li>Transport Required: No</li></ul><p>Sincerely,<br/>Rabaul Hotel</p>
+----------------------------------------
+==== EMAIL (simulated) ====
+To: staff@localhost
+Subject: New Booking #4
+From: no-reply@localhost
+Date: 2025-09-17T14:45:13+00:00
+Body:
+<h2>New Booking Received</h2><p><strong>Name:</strong> Apsie Tese</p><p><strong>Email:</strong> apsiitese@gmail.com</p><p><strong>Phone:</strong> +675 71570096</p><p><strong>Room Type:</strong> budget</p><p><strong>Guests:</strong> 2</p><p><strong>Check-in:</strong> 2025-09-18</p><p><strong>Check-out:</strong> 2025-09-19</p><h3>Transport</h3><p><strong>Required:</strong> No</p><p><strong>Notes:</strong> i will pay at the  hotel</p>
+----------------------------------------
+==== EMAIL (simulated) ====
+To: apsiitese@gmail.com
+Subject: Your Booking Has Been Received
+From: no-reply@localhost
+Date: 2025-09-17T14:45:15+00:00
+Body:
+<p>Dear Apsie Tese,</p><p>Thank you for your booking at Rabaul Hotel. We have received your request and will confirm it shortly.</p><p><strong>Summary</strong></p><ul><li>Room Type: budget</li><li>Guests: 2</li><li>Check-in: 2025-09-18</li><li>Check-out: 2025-09-19</li><li>Transport Required: No</li></ul><p>Sincerely,<br/>Rabaul Hotel</p>
+----------------------------------------
